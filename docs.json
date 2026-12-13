@@ -26,20 +26,27 @@
         "group": "Topics",
         "pages": [
           "topics/automotive",
+          "topics/beauty-grooming",
           "topics/health-wellness",
-          "topics/restaurants"
+          "topics/home-services",
+          "topics/pets",
+          "topics/professional-services",
+          "topics/restaurants",
+          "topics/retail"
         ]
       },
       {
         "group": "Areas",
         "pages": [
-          "areas/knoxville"
+          "areas/knoxville",
+          "areas/madison"
         ]
       },
       {
         "group": "Featured Businesses",
         "pages": [
           "clients/airzona-heating-cooling-llc-zona-plumbing-llc",
+          "clients/champion-plumbing-nichols-hills",
           "clients/local-irrigation-palm-harbor"
         ]
       }
